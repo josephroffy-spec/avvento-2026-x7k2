@@ -1,0 +1,33 @@
+/* Aeroplanino dei desideri, giorno 9. Stili confinati al modulo. */
+.a9-host,.a9-admin{margin:18px 0;}
+.a9-host[hidden],.a9-admin[hidden],#a9PreviewArea[hidden]{display:none!important}
+.a9-host h3,.a9-admin h3{margin:0 0 10px}
+.a9-intro{margin:8px 0 15px;line-height:1.55}
+.a9-stage{position:relative;overflow:hidden;height:205px;border-radius:20px;background:linear-gradient(180deg,#07152f,#1d3d67 68%,#5f7ea9);isolation:isolate}
+.a9-stars{position:absolute;inset:0;background-image:radial-gradient(circle,#fff 1px,transparent 1.8px),radial-gradient(circle,#bedcff 1px,transparent 1.8px);background-size:45px 54px,71px 82px;background-position:5px 16px,22px 44px;opacity:.63}
+.a9-moon{position:absolute;right:11%;top:12%;width:35px;height:35px;border-radius:50%;background:#fff5d5;box-shadow:0 0 27px 9px #f4edb275}
+.a9-horizon{position:absolute;bottom:-48px;left:-9%;width:118%;height:100px;border-radius:50%;background:linear-gradient(#2c5575,#213d65)}
+.a9-flight{position:absolute;left:8%;top:67%;width:75px;height:55px;opacity:0;transform:translate(0,0) rotate(-17deg);z-index:2}
+.a9-paper-plane{position:absolute;font-size:52px;color:#f5fbff;text-shadow:0 0 12px #9dd5ff;transform:scaleX(1.05);line-height:1}
+.a9-trail{position:absolute;left:-140px;top:24px;width:155px;height:3px;border-radius:30px;background:linear-gradient(90deg,transparent,#b7edff 90%);filter:drop-shadow(0 0 5px #b1e6ff)}
+.a9-flying .a9-flight{opacity:1;animation:a9fly 2.45s cubic-bezier(.36,.04,.58,1) forwards}
+@keyframes a9fly{0%{opacity:0;transform:translate(-18px,30px) rotate(-17deg) scale(.8)}9%{opacity:1}37%{transform:translate(90px,-28px) rotate(-26deg) scale(1.08)}68%{opacity:1;transform:translate(175px,-83px) rotate(-19deg) scale(.9)}100%{opacity:0;transform:translate(310px,-170px) rotate(-10deg) scale(.45)}}
+.a9-sheet{position:relative;margin:15px auto 0;padding:16px;border:1px solid #e1ccbd;border-radius:13px;background:#fff9ed;color:#34232e;max-width:540px;box-shadow:0 7px 22px #190e1520;transform-origin:center top}
+.a9-sheet.a9-folding{animation:a9fold .95s ease-in-out forwards}
+@keyframes a9fold{0%{transform:scaleY(1) rotate(0);opacity:1}40%{transform:scaleY(.75) rotate(-2deg)}72%{transform:scaleY(.3) rotate(3deg)}100%{transform:scale(.1,.14) rotate(-9deg);opacity:0}}
+.a9-caption{font-weight:700;margin:0 0 8px}
+.a9-textarea{width:100%;min-height:110px;box-sizing:border-box;resize:vertical}
+.a9-form{display:flex;flex-direction:column;gap:10px}
+.a9-counter{display:block;text-align:right;font-size:12px;opacity:.75}
+.a9-hint,.a9-status{font-size:13px;margin:12px 0;line-height:1.5}
+.a9-saved-text,.a9-reply-text,.a9-message-text{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.55}
+.a9-reply-text{border-top:1px solid #c9b9ba;padding-top:12px}
+.a9-admin label{display:block;margin:10px 0}
+.a9-admin .campo{width:100%;box-sizing:border-box}
+.a9-admin-actions{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.a9-check{display:flex!important;align-items:center;gap:8px}
+.a9-responses{margin-top:22px;border-top:1px solid #d6c6ba;padding-top:12px}
+.a9-message{margin:12px 0;padding:14px;border:1px solid #cdbdb7;border-radius:12px}
+.a9-message small{display:block;opacity:.75;margin:8px 0}
+.a9-message textarea{margin:8px 0}
+@media (prefers-reduced-motion:reduce){.a9-flying .a9-flight,.a9-sheet.a9-folding{animation-duration:.01ms}}
